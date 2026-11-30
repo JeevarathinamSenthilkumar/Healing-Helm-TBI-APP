@@ -1,0 +1,9 @@
+{
+  "name": "Healing Helm",
+  "short_name": "Healing Helm",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#102e58",
+  "icons": []
+}
